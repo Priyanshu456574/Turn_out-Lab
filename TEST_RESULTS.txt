@@ -1,0 +1,33 @@
+test_forecast (test_core.CoreTests.test_forecast) ... ok
+test_guardrails (test_core.CoreTests.test_guardrails) ... ok
+test_historical (test_core.CoreTests.test_historical) ... ok
+test_task_validation_and_persistence (test_core.CoreTests.test_task_validation_and_persistence) ... ok
+test_budget_simulation (test_copilot.CopilotTests.test_budget_simulation) ... ok
+test_capacity_and_saved_changes (test_copilot.CopilotTests.test_capacity_and_saved_changes) ... ok
+test_compare_and_causality (test_copilot.CopilotTests.test_compare_and_causality) ... ok
+test_date_isolation_and_arbitrary_sql (test_copilot.CopilotTests.test_date_isolation_and_arbitrary_sql) ... ok
+test_followup_campaign_and_metric (test_copilot.CopilotTests.test_followup_campaign_and_metric) ... ok
+test_funnel_and_no_shows (test_copilot.CopilotTests.test_funnel_and_no_shows) ... ok
+test_mock_llm_invalid_task (test_copilot.CopilotTests.test_mock_llm_invalid_task) ... ok
+test_mock_llm_tool_followup (test_copilot.CopilotTests.test_mock_llm_tool_followup) ... ok
+test_observations_fresh (test_copilot.CopilotTests.test_observations_fresh) ... ok
+test_recovery (test_copilot.CopilotTests.test_recovery) ... ok
+test_sql_read_only (test_copilot.CopilotTests.test_sql_read_only) ... ok
+test_task_confirm_only_and_replay (test_copilot.CopilotTests.test_task_confirm_only_and_replay) ... ok
+test_unknown_and_invalid (test_copilot.CopilotTests.test_unknown_and_invalid) ... ok
+test_directional_update (test_decisions.DecisionTests.test_directional_update) ... ok
+test_invalid (test_decisions.DecisionTests.test_invalid) ... ok
+test_no_evidence (test_decisions.DecisionTests.test_no_evidence) ... ok
+test_provisional_scale (test_decisions.DecisionTests.test_provisional_scale) ... ok
+test_recovery_and_concierge (test_decisions.DecisionTests.test_recovery_and_concierge) ... ok
+test_safety_override (test_decisions.DecisionTests.test_safety_override) ... ok
+test_saved_evidence_and_chat (test_decisions.DecisionTests.test_saved_evidence_and_chat) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 1.628s
+
+OK
+Live Gemini: attempted from build environment; DNS resolution failed before authentication. No live response verified.
+JavaScript syntax: PASS (node --check).
+Original attendee workbook: exact SHA-256 match against user-supplied workbook.
+Browser end-to-end: attempted; Chromium blocked localhost navigation (ERR_BLOCKED_BY_ADMINISTRATOR). Not verified.
